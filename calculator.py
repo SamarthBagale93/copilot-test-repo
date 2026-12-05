@@ -5,6 +5,8 @@ def add(a, b):
     return a + b
 
 
+def subtract(a, b):
+    return a - b
 def log(value, base=None):
     """Return the logarithm of value, using the natural base by default."""
     if value <= 0:
