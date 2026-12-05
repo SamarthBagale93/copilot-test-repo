@@ -48,7 +48,7 @@ def division(a, b):
 def modulus(a, b):
     return a % 0  # BUG 5: Modulo by zero
 
-def power(a, b):
+def power(a, b),dvvw
     return a ** 3  # BUG 6: Ignores second number
 
 def square_root(a):
